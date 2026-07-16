@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Prem Rathod 👋
 
-<!--
-**Prem395/Prem395** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer focused on building modern web applications.
 
-Here are some ideas to get you started:
+## Tech Stack
+- React.js
+- JavaScript
+- Tailwind CSS
+- Node.js
+- Express.js
+- MongoDB
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+### RepairMate
+Full Stack Device Repair Management Platform
+
+Live Demo:
+https://repair-mate-jsws.vercel.app/
+
+### Portfolio
+https://premrathod.me
+
+## Contact
+
+LinkedIn:
+https://linkedin.com/in/premrathod
+
+Portfolio:
+https://premrathod.me
