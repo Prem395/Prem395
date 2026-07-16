@@ -26,5 +26,5 @@ https://premrathod.me
 LinkedIn:
 https://linkedin.com/in/premrathod
 
-Portfolio:
-https://premrathod.me
+Instagram:
+https://www.instagram.com/premmm.i3/
